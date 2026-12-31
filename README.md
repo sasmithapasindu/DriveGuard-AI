@@ -151,18 +151,25 @@ Actual SMART accessibility depends on the drive, controller and system permissio
 - smartmontools
 - Internet connection for initial dependency installation
 
+
 ### Getting Started
 
-1. Install [Python 3.12](https://www.python.org/downloads/).
+1. Install [Python 3.12 (64-bit)](https://www.python.org/downloads/).
 2. Install [smartmontools](https://www.smartmontools.org/).
 3. Download the desktop ZIP from the [release page](https://github.com/sasmithapasindu/DriveGuard-AI/releases/tag/v1.0.0-beta.1).
-4. Extract the downloaded ZIP.
-5. Open the extracted application folder.
-6. Double-click `Start_DriveGuard.bat`.
-7. Wait for the application to open in your browser.
-8. Click **Scan drive**, select a device and read its SMART data.
+4. Extract the entire ZIP into a folder.
+5. Right-click `Start_DriveGuard.bat` and select **Run as administrator**.
+6. Wait for the application to open automatically.
+7. Select **Scan drive**, choose a connected device and read its SMART data.
 
-Some storage controllers may require administrator privileges for SMART access.
+### Troubleshooting
+
+- Do not run the application directly from inside the ZIP archive.
+- If the browser does not open automatically, visit http://127.0.0.1:8501 manually.
+- Keep the command prompt window open while using the application.
+- Administrator privileges may be required to access SMART data.
+- Only run the launcher with elevated privileges if you trust the downloaded package.
+- Press Ctrl+C in the command prompt to stop the application.
 
 ## Technologies Used
 
