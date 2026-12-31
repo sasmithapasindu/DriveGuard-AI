@@ -1,6 +1,67 @@
 
 <div align="center">
 
+  
+## Application Preview
+
+### HDD Anomaly Detection
+
+![HDD Anomaly Assessment](screenshots/hdd-assessment.png)
+
+Model-specific AI anomaly detection combined with independent SMART diagnostics.
+
+### SSD Diagnostics
+
+![SSD Assessment](screenshots/ssd-assessment.png)
+
+SMART-based SSD diagnostics, including temperature, media errors and reported endurance usage.
+
+<details>
+<summary><b>Storage Dashboard and Drive Selection</b></summary>
+
+### Storage Dashboard
+
+![Storage Dashboard](screenshots/dashboard.webp)
+
+### Connected Drive Selection
+
+![Drive Selection](screenshots/drive-selection.png)
+
+*Serial number endings have been concealed for privacy.*
+
+</details>
+
+<details>
+<summary><b>Detailed SMART Diagnostics</b></summary>
+
+### Drive Identity and SMART Findings
+
+![Diagnostic Details](screenshots/diagnostic-details1.png)
+
+### SMART Attributes and Recommended Actions
+
+![SMART Readings](screenshots/diagnostic-details2.png)
+
+</details>
+
+<details>
+<summary><b>AI Model Performance and Evaluation</b></summary>
+
+### Independent Test Results
+
+![Model Performance](screenshots/model-performance1.png)
+
+### Manufacturer-Level Evaluation
+
+![Manufacturer Evaluation](screenshots/model-performance2.png)
+
+Anomaly flag rates are not failure prediction accuracy or manufacturer reliability rankings.
+
+</details>
+
+---
+
+
 # DriveGuard AI
 
 ### Intelligent HDD Diagnostics and Anomaly Detection
